@@ -228,7 +228,7 @@ GitHub Actions. Вони включають обробку пакетів
 до репозиторію, а також у GitHub Actions.
 
 Репозиторій:
-https://github.com/Maksmaster/cryptography-security-system
+https://github.com/Maksmasters/cryptography-security-system
 
 Автоматизовані перевірки:
-https://github.com/Maksmaster/cryptography-security-system/actions
+https://github.com/Maksmasters/cryptography-security-system/actions
